@@ -21,9 +21,6 @@ Aplicación offline tipo "¿Quién quiere ser millonario?" para evaluación educ
 - JavaScript Vanilla
 - JSON (base de datos local)
 
-## 📦 Empaquetado
-
-Se empaquetará con Electron para generar .exe portable.
 
 ## 👩‍🏫 Caso de uso
 
