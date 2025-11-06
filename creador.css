@@ -1,0 +1,191 @@
+/*
+ * ========================================================
+ * == ESTILOS ESPECÍFICOS PARA EL CREADOR (creador.html) ==
+ * ========================================================
+ */
+
+#app-container.creator-container {
+    max-width: 1400px;
+}
+
+.creator-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+}
+.creator-header h1 {
+    color: #FFA500;
+    font-size: 2rem;
+}
+
+.creator-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    height: calc(100% - 70px);
+}
+
+.list-column, .form-column {
+    height: 100%;
+    overflow-y: auto;
+    padding-right: 1rem;
+}
+
+/* Scrollbar personalizado para las columnas del creador */
+.list-column::-webkit-scrollbar,
+.form-column::-webkit-scrollbar {
+    width: 8px;
+}
+.list-column::-webkit-scrollbar-thumb,
+.form-column::-webkit-scrollbar-thumb {
+    background: #FFA500;
+    border-radius: 4px;
+}
+.list-column::-webkit-scrollbar-track,
+.form-column::-webkit-scrollbar-track {
+    background: #00001a;
+}
+
+
+.list-column h2, .form-column h3 {
+    color: #FFA500;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #333;
+    padding-bottom: 0.5rem;
+}
+
+/* --- Columna de Lista --- */
+.lista-ediciones {
+    list-style: none;
+    margin-bottom: 1.5rem;
+}
+.edicion-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #020230;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 0.5rem;
+    border: 1px solid #333;
+}
+.edicion-item-titulo {
+    font-size: 1.1rem;
+    flex-grow: 1;
+}
+.edicion-item-botones {
+    display: flex;
+    gap: 0.5rem;
+}
+.btn-icono {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #ccc;
+    transition: all 0.2s ease;
+}
+.btn-icono.editar:hover { color: #FFA500; }
+.btn-icono.eliminar:hover { color: #dc3545; }
+
+
+/* --- Columna de Formulario --- */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+.form-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #ccc;
+    margin-bottom: 0.5rem;
+}
+.form-group input[type="text"],
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    background: #020230;
+    border: 1px solid #555;
+    border-radius: 5px;
+    color: #FFF;
+}
+.form-group input[type="text"]:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #FFA500;
+    box-shadow: 0 0 10px rgba(255, 165, 0, 0.3);
+}
+.form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.form-divider {
+    border: 0;
+    border-top: 1px solid #333;
+    margin: 2rem 0;
+}
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid #333;
+}
+
+/* Bloque de Pregunta Dinámica */
+.question-block {
+    background: #00001a;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+.question-block-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+.question-block-header h4 {
+    color: #FFA500;
+    font-size: 1.2rem;
+}
+.btn-eliminar-pregunta {
+    background: #dc3545;
+    color: #FFF;
+    border: none;
+    border-radius: 5px;
+    padding: 0.3rem 0.6rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.btn-eliminar-pregunta:hover {
+    background: #b02a37;
+}
+
+.question-options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.form-group.opcion-correcta-group {
+    margin-top: 1rem;
+}
+.form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    background: #020230;
+    border: 1px solid #555;
+    border-radius: 5px;
+    color: #FFF;
+}

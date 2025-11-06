@@ -1,0 +1,110 @@
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Creador de Ediciones - Millonario</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="creador.css">
+    </head>
+    <body>
+
+        <div id="app-container" class="creator-container">
+            
+            <div class="bg-animation-container">
+                <div class="bg-orb"></div><div class="bg-orb"></div>
+                <div class="bg-orb"></div><div class="bg-orb"></div>
+            </div>
+
+            <div id="pantalla-creador" class="pantalla activa">
+                <header class="creator-header">
+                    <h1>Herramienta de Creación</h1>
+                    <a href="index.html" class="btn-salir">← Volver al Juego</a>
+                </header>
+
+                <div class="creator-layout">
+                    
+                    <aside class="list-column">
+                        <h2>Ediciones Existentes</h2>
+                        <ul id="lista-ediciones-existentes" class="lista-ediciones">
+                            <!-- JS llenará esta lista -->
+                        </ul>
+                        <button id="btn-nueva-edicion" class="btn-edicion">
+                            + Crear Nueva Edición
+                        </button>
+                    </aside>
+
+                    <main class="form-column">
+                        <form id="editor-form">
+                            <input type="hidden" id="edicion-id">
+                            
+                            <div class="form-group">
+                                <label for="edicion-titulo">Título de la Edición:</label>
+                                <input type="text" id="edicion-titulo" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="edicion-presentacion">Texto de Presentación (Intro):</label>
+                                <textarea id="edicion-presentacion" rows="4" required></textarea>
+                            </div>
+
+                            <hr class="form-divider">
+
+                            <h3>Preguntas</h3>
+                            
+                            <div id="preguntas-container">
+                                <!-- JS llenará esto con bloques de preguntas -->
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button" id="btn-add-pregunta" class="btn-modal btn-cancelar">
+                                    + Añadir Pregunta
+                                </button>
+                                <button type="submit" id="btn-save-edicion" class="btn-modal btn-confirmar">
+                                    Guardar Cambios
+                                </button>
+                            </div>
+                        </form>
+                    </main>
+
+                </div>
+            </div>
+        </div> <!-- Fin de #app-container -->
+
+        <!-- ========================================== -->
+        <!-- MODALES PARA EL CREADOR -->
+        <!-- ========================================== -->
+
+        <div id="modal-confirmar-eliminar" class="modal-overlay">
+            <div class="modal-contenido">
+                <h3>Confirmar Eliminación</h3>
+                <p>¿Estás seguro de que quieres eliminar esta edición? Esta acción no se puede deshacer.</p>
+                <div class="modal-botones">
+                    <button id="btn-modal-cancelar-eliminar" class="btn-modal btn-cancelar">Cancelar</button>
+                    <button id="btn-modal-confirmar-eliminar" class="btn-modal btn-confirmar">Eliminar</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-guardado-exitoso" class="modal-overlay">
+            <div class="modal-contenido">
+                <h3>¡Guardado!</h3>
+                <p>Tu archivo <strong>'ediciones.json'</strong> está listo para descargarse.</p>
+                <p style="font-weight: bold; color: #FFA500;">
+                    INSTRUCCIÓN IMPORTANTE:
+                </p>
+                <p>
+                    Deberás guardar este archivo y <strong>sobrescribir</strong> el que se encuentra en la carpeta <strong>/data/</strong> del proyecto.
+                </p>
+                <div class="modal-botones">
+                    <button id="btn-modal-cerrar-guardado" class="btn-modal btn-confirmar">Entendido</button>
+                </div>
+            </div>
+        </div>
+
+        <script src="creador.js"></script>
+    </body>
+    </html>

@@ -1,0 +1,583 @@
+/* --- 1. GLOBALES Y RESET --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    height: 100%;
+    overflow: hidden;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #020230;
+    color: #FFFFFF;
+    display: grid;
+    place-items: center;
+}
+
+/* --- 2. LAYOUT PRINCIPAL DE LA APP --- */
+#app-container {
+    width: 100%;
+    max-width: 1200px;
+    height: 95vh;
+    background-color: #00001a;
+    border: 2px solid #FFA500;
+    border-radius: 15px;
+    display: flex;
+    overflow: hidden;
+    position: relative; 
+}
+
+/* --- 3. LÓGICA DE MANEJO DE PANTALLAS --- */
+.pantalla {
+    display: none;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    padding: 2rem;
+    overflow-y: auto;
+    position: relative;
+    z-index: 10;
+}
+.pantalla.activa {
+    display: flex;
+    animation: slideInUp 0.5s ease-out;
+}
+
+/* Scrollbar personalizado */
+.pantalla::-webkit-scrollbar {
+    width: 8px;
+}
+.pantalla::-webkit-scrollbar-thumb {
+    background: #FFA500;
+    border-radius: 4px;
+}
+.pantalla::-webkit-scrollbar-track {
+    background: #00001a;
+}
+
+
+/* --- 4. PANTALLA 1: INICIO --- */
+#pantalla-inicio {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.logo {
+    max-width: 300px;
+    margin-bottom: 2rem;
+}
+#pantalla-inicio h1 {
+    font-size: 2.5rem;
+    color: #FFA500;
+    margin-bottom: 0.5rem;
+}
+.seleccion-container {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 2rem;
+}
+
+/* Botón de Edición */
+.btn-edicion {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(145deg, #020240, #00002a);
+    border: 2px solid #FFA500;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-size: 1.2rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease-out;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.btn-edicion:hover {
+    background: linear-gradient(145deg, #ffb300, #ffa500);
+    color: #000;
+    transform: scale(1.02);
+}
+
+/* Botón Creador */
+.btn-creador {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(145deg, #ffb300, #ffa500);
+    color: #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    z-index: 1001;
+    transition: all 0.2s ease-out;
+}
+.btn-creador:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+.btn-creador span { transition: transform 0.2s ease-out; }
+.btn-creador:hover span { transform: rotate(90deg); }
+
+/* --- 5. PANTALLA 2: JUEGO --- */
+#pantalla-juego {
+    padding: 1rem;
+    padding-top: 0;
+}
+.juego-header {
+    width: 100%;
+    padding: 1rem 0;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+}
+.btn-salir {
+    background: none;
+    border: 1px solid #FFA500;
+    color: #FFA500;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+.btn-salir:hover { background: #FFA500; color: #000; }
+
+.quiz-progress-container {
+    flex-grow: 1;
+    margin: 0 2rem;
+    text-align: center;
+}
+#quiz-progress-texto {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-bottom: 0.25rem;
+    display: block;
+}
+.quiz-progress-bar-container {
+    width: 100%;
+    height: 10px;
+    background: #000;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.quiz-progress-bar {
+    width: 10%; 
+    height: 100%;
+    background: linear-gradient(90deg, #ffb300, #ffa500);
+    border-radius: 5px;
+    transition: width 0.5s ease-out;
+}
+
+.puntaje-actual-display {
+    text-align: right;
+    min-width: 150px;
+}
+.puntaje-label {
+    font-size: 0.9rem;
+    color: #ccc;
+    display: block;
+}
+#puntaje-actual-texto {
+    font-size: 1.75rem;
+    font-weight: bold;
+    color: #FFA500;
+}
+
+.juego-layout {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    gap: 1rem;
+    width: 100%;
+    height: calc(100% - 78px);
+}
+.columna-lateral, .columna-central {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow-y: auto;
+}
+
+/* --- 6. COMPONENTES DEL JUEGO --- */
+#comodines-container {
+    justify-content: flex-start;
+    padding-top: 2rem;
+    gap: 1.5rem;
+    align-items: center;
+}
+.comodin {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #020240, #00002a);
+    border: 2px solid #FFA500;
+    color: #FFA500;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease-out;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.comodin:hover {
+    background: linear-gradient(145deg, #ffb300, #ffa500);
+    color: #000;
+    transform: scale(1.05);
+}
+.comodin.usado {
+    background: #333;
+    color: #777;
+    border-color: #555;
+    cursor: not-allowed;
+    opacity: 0.6;
+    transform: scale(1);
+}
+
+.caja-pregunta {
+    width: 100%;
+    min-height: 150px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(145deg, #00001a, #020230);
+    border: 2px solid #FFA500;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    text-align: center;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.timer-progress-bar-container {
+    width: 100%;
+    height: 8px;
+    background: #000;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 1rem;
+}
+.timer-progress-bar {
+    width: 100%;
+    height: 100%;
+    background: #FFA500;
+    border-radius: 4px;
+    transition: width 0.5s linear;
+}
+
+.opciones-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+.opcion {
+    width: 100%;
+    min-height: 80px;
+    padding: 1rem;
+    background: linear-gradient(145deg, #020240, #00002a);
+    border: 2px solid #FFA500;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-size: 1.25rem;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: all 0.2s ease-out;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.opcion:not(:disabled):hover {
+    background: linear-gradient(145deg, #ffb300, #ffa500);
+    color: #000;
+    transform: scale(1.02);
+}
+.opcion:disabled {
+    background: #1a1a2e;
+    border-color: #444;
+    color: #777;
+    cursor: not-allowed;
+    opacity: 1;
+}
+.opcion:disabled:hover { transform: scale(1); }
+.opcion-letra {
+    color: #FFA500;
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    transition: color 0.2s ease-out;
+}
+.opcion:not(:disabled):hover .opcion-letra { color: #000; }
+.opcion:disabled .opcion-letra { color: #555; }
+
+.opcion.correcta {
+    background: #28a745 !important;
+    border-color: #28a745 !important;
+    color: #FFF !important;
+}
+.opcion.incorrecta {
+    background: #dc3545 !important;
+    border-color: #dc3545 !important;
+    color: #FFF !important;
+}
+.opcion.anim-correcta { animation: pulseCorrect 1s ease; }
+.opcion.anim-incorrecta { animation: shakeIncorrect 1s ease; }
+
+.btn-siguiente {
+    width: 100%;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    background: linear-gradient(145deg, #ffb300, #ffa500);
+    border: none;
+    border-radius: 8px;
+    color: #000;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease-out;
+    animation: fadeIn 0.5s ease-out;
+}
+.btn-siguiente:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+.piramide-puntaje {
+    list-style: none;
+    width: 100%;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0.5rem;
+}
+.nivel-puntaje {
+    padding: 0.5rem 1rem;
+    background: #00001a;
+    border: 1px solid #333;
+    border-radius: 5px;
+    color: #FFA500;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    transition: all 0.2s ease;
+}
+.nivel-puntaje.actual {
+    background: #FFA500;
+    color: #000;
+    font-weight: bold;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 165, 0, 0.5);
+}
+
+/* --- 7. PANTALLA 3: RESULTADO --- */
+#pantalla-resultado {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+#pantalla-resultado h2 { font-size: 3rem; color: #FFA500; }
+.resultado-subtitulo { font-size: 1.5rem; margin-top: 1rem; }
+.resultado-puntaje-final {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #FFA500;
+    margin: 1rem 0 2rem 0;
+}
+.resultado-icono-container {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 1.5rem auto;
+    position: relative;
+}
+.resultado-icono-container.win::before {
+    content: '🏆';
+    font-size: 100px;
+    line-height: 1;
+    animation: win-anim 0.8s ease-out;
+}
+.resultado-icono-container.loss::before {
+    content: '❌';
+    font-size: 100px;
+    line-height: 1;
+    animation: loss-anim 0.8s ease-out;
+}
+
+/* --- 8. ESTILOS DE MODALES --- */
+.modal-overlay {
+    display: none; 
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.modal-overlay.activa {
+    display: flex;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.modal-contenido {
+    background: linear-gradient(145deg, #00001a, #020230);
+    border: 2px solid #FFA500;
+    border-radius: 10px;
+    padding: 2rem;
+    width: 90%;
+    max-width: 500px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    animation: slideInUp 0.4s ease-out;
+}
+.modal-contenido h3 {
+    font-size: 1.75rem;
+    color: #FFA500;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+.modal-contenido p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.4;
+    text-align: center;
+}
+.modal-descripcion {
+    font-style: italic;
+    color: #ccc;
+    text-align: center;
+    border-bottom: 1px solid #333;
+    padding-bottom: 1.5rem;
+}
+.modal-info-detalles {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+.detalle-badge {
+    background: #020230;
+    border: 1px solid #FFA500;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+.modal-lista-comodines {
+    list-style: none;
+    margin-bottom: 2rem;
+    padding-left: 0.5rem;
+}
+.modal-lista-comodines li { margin-bottom: 0.5rem; }
+
+.modal-contenido.modal-timer {
+    max-width: 350px;
+    text-align: center;
+}
+#timer-comodin-texto {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #FFA500;
+    font-family: 'Courier New', Courier, monospace;
+    display: block;
+    margin-bottom: 1rem;
+}
+#btn-modal-cerrar-timer {
+    width: 100%;
+}
+
+.modal-botones {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+}
+.btn-modal {
+    flex-grow: 1;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease-out;
+}
+.btn-modal.btn-cancelar {
+    background: #5c5c5c;
+    color: #FFF;
+}
+.btn-modal.btn-cancelar:hover { background: #808080; }
+.btn-modal.btn-confirmar {
+    background: linear-gradient(145deg, #ffb300, #ffa500);
+    color: #000;
+}
+.btn-modal.btn-confirmar:hover { background: linear-gradient(145deg, #ffc966, #ffb300); }
+
+
+/* --- 9. FONDO ANIMADO --- */
+.bg-animation-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+}
+.bg-orb {
+    position: absolute;
+    background: rgba(255, 165, 0, 0.08);
+    border-radius: 50%;
+    animation: float 20s infinite ease-in-out;
+}
+.bg-orb:nth-child(1) { width: 200px; height: 200px; bottom: -50px; left: 10%; animation-duration: 25s; }
+.bg-orb:nth-child(2) { width: 300px; height: 300px; top: -100px; right: 10%; animation-duration: 30s; }
+.bg-orb:nth-child(3) { width: 150px; height: 150px; bottom: 20%; right: 20%; animation-duration: 20s; }
+.bg-orb:nth-child(4) { width: 100px; height: 100px; top: 30%; left: 20%; animation-duration: 35s; }
+
+/* --- 10. ANIMACIONES --- */
+@keyframes float {
+    0% { transform: translateY(0) scale(1); opacity: 0.1; }
+    50% { transform: translateY(-100px) scale(1.2); opacity: 0.2; }
+    100% { transform: translateY(0) scale(1); opacity: 0.1; }
+}
+@keyframes pulseCorrect {
+    0%   { transform: scale(1); box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.7); }
+    70%  { transform: scale(1.05); box-shadow: 0 0 10px 20px rgba(40, 167, 69, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(40, 167, 69, 0); }
+}
+@keyframes shakeIncorrect {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+    20%, 40%, 60%, 80% { transform: translateX(5px); }
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes slideInUp {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+@keyframes win-anim {
+    0% { transform: scale(0.5); opacity: 0; }
+    50% { transform: scale(1.2) rotate(-10deg); opacity: 1; }
+    100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+@keyframes loss-anim {
+    0% { transform: scale(0.5) rotate(0deg); opacity: 0; }
+    50% { transform: scale(1.2); opacity: 1; }
+    70% { transform: scale(0.9) rotate(15deg); }
+    85% { transform: scale(1.1) rotate(-10deg); }
+    100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}

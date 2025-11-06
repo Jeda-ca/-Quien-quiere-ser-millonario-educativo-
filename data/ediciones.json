@@ -1,0 +1,472 @@
+{
+  "ediciones": [
+    {
+      "id": "edicion-art-1-10",
+      "titulo": "Edición código de la Infancia y la Adolescencia (Artículos 1 al 10)",
+      "presentacion": "¡Bienvenidos y bienvenidas a una nueva edición de “¿Quién quiere ser millonario?”, versión educativa! Hoy pondremos a prueba nuestros conocimientos sobre el Código de la Infancia y la Adolescencia de Colombia. El objetivo es responder correctamente cada pregunta para avanzar al siguiente nivel.",
+      "preguntas": [
+        {
+          "nivel": 1,
+          "pregunta": "¿Cuál es la finalidad del Código de la Infancia y la Adolescencia?",
+          "opciones": [
+            { "letra": "A", "texto": "Regular el trabajo infantil" },
+            { "letra": "B", "texto": "Garantizar el pleno y armonioso desarrollo de los niños, niñas y adolescentes" },
+            { "letra": "C", "texto": "Sancionar a los padres negligentes" },
+            { "letra": "D", "texto": "Promover la adopción internacional" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 2,
+          "pregunta": "Según el Artículo 2, ¿quiénes son responsables de garantizar los derechos de los niños, niñas y adolescentes?",
+          "opciones": [
+            { "letra": "A", "texto": "Solo el Estado" },
+            { "letra": "B", "texto": "Solo la familia" },
+            { "letra": "C", "texto": "La familia, la sociedad y el Estado" },
+            { "letra": "D", "texto": "Las instituciones educativas" }
+          ],
+          "respuestaCorrecta": "C"
+        },
+        {
+          "nivel": 3,
+          "pregunta": "De acuerdo con el Artículo 3, ¿quiénes son considerados sujetos titulares de derechos?",
+          "opciones": [
+            { "letra": "A", "texto": "Solo los adolescentes" },
+            { "letra": "B", "texto": "Solo los niños menores de 12 años" },
+            { "letra": "C", "texto": "Todas las personas menores de 18 años" },
+            { "letra": "D", "texto": "Solo los mayores de 15 años" }
+          ],
+          "respuestaCorrecta": "C"
+        },
+        {
+          "nivel": 4,
+          "pregunta": "Según el Código, ¿a quién se aplica este conjunto de normas?",
+          "opciones": [
+            { "letra": "A", "texto": "Solo a los nacionales colombianos" },
+            { "letra": "B", "texto": "A los niños, niñas y adolescentes nacionales o extranjeros en el territorio colombiano" },
+            { "letra": "C", "texto": "Solo a los niños en situación de vulnerabilidad" },
+            { "letra": "D", "texto": "Solo a los extranjeros residentes" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 5,
+          "pregunta": "¿Qué naturaleza tienen las normas del Código de la Infancia y la Adolescencia?",
+          "opciones": [
+            { "letra": "A", "texto": "Son opcionales" },
+            { "letra": "B", "texto": "Son de carácter económico" },
+            { "letra": "C", "texto": "Son de orden público e irrenunciables" },
+            { "letra": "D", "texto": "Solo aplican en casos judiciales" }
+          ],
+          "respuestaCorrecta": "C"
+        },
+        {
+          "nivel": 6,
+          "pregunta": "¿Qué principio se aplica al interpretar las normas del Código según el Artículo 6?",
+          "opciones": [
+            { "letra": "A", "texto": "La norma más antigua" },
+            { "letra": "B", "texto": "La norma más favorable al interés superior del niño, niña o adolescente" },
+            { "letra": "C", "texto": "La que beneficie al Estado" },
+            { "letra": "D", "texto": "La interpretación literal" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 7,
+          "pregunta": "¿Qué significa “protección integral” según el Artículo 7?",
+          "opciones": [
+            { "letra": "A", "texto": "Vigilar que los niños cumplan sus deberes" },
+            { "letra": "B", "texto": "Reconocer a los niños como sujetos de derechos y garantizar su cumplimiento y restablecimiento" },
+            { "letra": "C", "texto": "Limitar los derechos para proteger la seguridad" },
+            { "letra": "D", "texto": "Castigar las faltas contra los derechos de los menores" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 8,
+          "pregunta": "El “interés superior del niño” implica:",
+          "opciones": [
+            { "letra": "A", "texto": "Favorecer siempre las normas más antiguas" },
+            { "letra": "B", "texto": "Considerar los derechos de los adultos primero" },
+            { "letra": "C", "texto": "Garantizar la satisfacción integral y simultánea de los derechos de los niños" },
+            { "letra": "D", "texto": "Aplicar la ley de manera estricta sin excepciones" }
+          ],
+          "respuestaCorrecta": "C"
+        },
+        {
+          "nivel": 9,
+          "pregunta": "En caso de conflicto entre los derechos de un niño y los de un adulto, ¿qué debe prevalecer?",
+          "opciones": [
+            { "letra": "A", "texto": "Los derechos del adulto" },
+            { "letra": "B", "texto": "Los derechos de la familia" },
+            { "letra": "C", "texto": "Los derechos del niño, niña o adolescente" },
+            { "letra": "D", "texto": "Los derechos económicos" }
+          ],
+          "respuestaCorrecta": "C"
+        },
+        {
+          "nivel": 10,
+          "pregunta": "¿Qué significa “corresponsabilidad” en el contexto del Código?",
+          "opciones": [
+            { "letra": "A", "texto": "Que solo el Estado es responsable del bienestar de los niños" },
+            { "letra": "B", "texto": "Que la familia, la sociedad y el Estado comparten la responsabilidad en su protección y cuidado" },
+            { "letra": "C", "texto": "Que los niños deben protegerse a sí mismos" },
+            { "letra": "D", "texto": "Que solo los docentes velan por los derechos de los menores" }
+          ],
+          "respuestaCorrecta": "B"
+        }
+      ]
+    },
+    {
+      "id": "edicion-art-11-20",
+      "titulo": "Edición código de la Infancia y la Adolescencia (Artículos 11 al 20)",
+      "presentacion": "¡Bienvenidos al juego “¿Quién quiere ser millonario?” versión educativa! Hoy continuaremos conociendo los principios, derechos y protecciones que el Código de la Infancia y la Adolescencia garantiza a todos los niños, niñas y adolescentes en Colombia.",
+      "preguntas": [
+        {
+          "nivel": 1,
+          "pregunta": "¿Qué establece el Artículo 11 sobre la exigibilidad de los derechos?",
+          "opciones": [
+            { "letra": "A", "texto": "Solo los padres pueden exigir los derechos de los niños" },
+            { "letra": "B", "texto": "Cualquier persona puede exigir ante la autoridad competente el cumplimiento de los derechos de los niños, niñas y adolescentes" },
+            { "letra": "C", "texto": "Solo las instituciones educativas pueden hacerlo" },
+            { "letra": "D", "texto": "Únicamente el Estado tiene esa facultad" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 2,
+          "pregunta": "Según el Artículo 11, ¿quién tiene la responsabilidad inexcusable de garantizar la protección y restablecimiento de los derechos de los menores?",
+          "opciones": [
+            { "letra": "A", "texto": "El Congreso" },
+            { "letra": "B", "texto": "La familia" },
+            { "letra": "C", "texto": "El Estado y todos sus agentes" },
+            { "letra": "D", "texto": "Las organizaciones internacionales" }
+          ],
+          "respuestaCorrecta": "C"
+        },
+        {
+          "nivel": 3,
+          "pregunta": "¿Qué papel cumple el Instituto Colombiano de Bienestar Familiar (ICBF) según el párrafo del Artículo 11?",
+          "opciones": [
+            { "letra": "A", "texto": "Ser un ente privado de apoyo educativo" },
+            { "letra": "B", "texto": "Coordinar el Sistema Nacional de Bienestar Familiar y definir lineamientos técnicos" },
+            { "letra": "C", "texto": "Solo otorgar subsidios económicos a familias vulnerables" },
+            { "letra": "D", "texto": "Supervisar escuelas rurales" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 4,
+          "pregunta": "¿Qué significa la “perspectiva de género” según el Artículo 12?",
+          "opciones": [
+            { "letra": "A", "texto": "Reconocer solo las diferencias biológicas entre hombres y mujeres" },
+            { "letra": "B", "texto": "Ignorar las diferencias culturales para lograr igualdad" },
+            { "letra": "C", "texto": "Reconocer las diferencias sociales, biológicas y psicológicas entre las personas según su sexo, edad y rol social" },
+            { "letra": "D", "texto": "Promover la superioridad de un género sobre otro" }
+          ],
+          "respuestaCorrecta": "C"
+        },
+        {
+          "nivel": 5,
+          "pregunta": "¿Qué garantiza el Artículo 13 a los niños y niñas de los pueblos indígenas y grupos étnicos?",
+          "opciones": [
+            { "letra": "A", "texto": "Solo el derecho a mantener sus costumbres" },
+            { "letra": "B", "texto": "Todos los derechos del Código, respetando sus culturas y organización social" },
+            { "letra": "C", "texto": "Solo los derechos del pueblo al que pertenecen" },
+            { "letra": "D", "texto": "Derechos limitados a su territorio" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 6,
+          "pregunta": "Según el Artículo 14, la responsabilidad parental implica:",
+          "opciones": [
+            { "letra": "A", "texto": "El control total del padre sobre los hijos" },
+            { "letra": "B", "texto": "La obligación de orientar, cuidar y acompañar sin recurrir a la violencia" },
+            { "letra": "C", "texto": "La delegación del cuidado en terceros" },
+            { "letra": "D", "texto": "Solo la autoridad legal sobre los bienes del menor" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 7,
+          "pregunta": "De acuerdo con el Artículo 15, ¿quiénes deben formar a los niños en el ejercicio responsable de sus derechos?",
+          "opciones": [
+            { "letra": "A", "texto": "Únicamente los padres" },
+            { "letra": "B", "texto": "La familia, la sociedad y el Estado" },
+            { "letra": "C", "texto": "Las instituciones religiosas" },
+            { "letra": "D", "texto": "Los psicólogos y docentes" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 8,
+          "pregunta": "¿Qué establece el Artículo 16 sobre el deber de vigilancia del Estado?",
+          "opciones": [
+            { "letra": "A", "texto": "Solo vigilar instituciones con ánimo de lucro" },
+            { "letra": "B", "texto": "Que el Estado debe supervisar a todas las personas e instituciones que cuidan o albergan menores" },
+            { "letra": "C", "texto": "Que el Estado no puede intervenir en hogares privados" },
+            { "letra": "D", "texto": "Que el ICBF solo puede vigilar instituciones públicas" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 9,
+          "pregunta": "¿Qué derechos protege el Artículo 17?",
+          "opciones": [
+            { "letra": "A", "texto": "A la educación y la cultura" },
+            { "letra": "B", "texto": "A la vida, la calidad de vida y un ambiente sano" },
+            { "letra": "C", "texto": "A la libertad de expresión" },
+            { "letra": "D", "texto": "A la seguridad y el empleo" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 10,
+          "pregunta": "Según el Artículo 20, los niños, niñas y adolescentes deben ser protegidos contra:",
+          "opciones": [
+            { "letra": "A", "texto": "El abandono, la explotación, la violencia, las guerras y cualquier acto que vulnere sus derechos" },
+            { "letra": "B", "texto": "Solo el trabajo infantil" },
+            { "letra": "C", "texto": "Únicamente los conflictos armados" },
+            { "letra": "D", "texto": "El abando pero no la explotación" }
+          ],
+          "respuestaCorrecta": "A"
+        }
+      ]
+    },
+    {
+      "id": "edicion-art-21-30",
+      "titulo": "Edición código de la Infancia y la Adolescencia (Artículos 21 al 30)",
+      "presentacion": "¡Bienvenidos nuevamente a “¿Quién quiere ser millonario?”, la versión educativa sobre los derechos de los niños, niñas y adolescentes! Hoy conoceremos los artículos 21 al 30 del Código de la Infancia y la Adolescencia, que garantizan derechos fundamentales como la libertad, la salud, la educación y la recreación.",
+      "preguntas": [
+        {
+          "nivel": 1,
+          "pregunta": "¿Qué establece el Artículo 21 sobre la libertad y seguridad personal de los niños, niñas y adolescentes?",
+          "opciones": [
+            { "letra": "A", "texto": "Pueden ser detenidos solo por decisión de sus padres" },
+            { "letra": "B", "texto": "No pueden ser privados de su libertad salvo en los casos definidos en el Código" },
+            { "letra": "C", "texto": "Pueden ser retenidos por razones educativas" },
+            { "letra": "D", "texto": "No tienen derecho a la libertad" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 2,
+          "pregunta": "Según el Artículo 22, ¿cuándo pueden los niños estar separados de su familia?",
+          "opciones": [
+            { "letra": "A", "texto": "Cuando la familia no garantiza sus derechos" },
+            { "letra": "B", "texto": "Cuando los padres se separan" },
+            { "letra": "C", "texto": "Cuando haya pobreza" },
+            { "letra": "D", "texto": "Cuando lo solicita la escuela" }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "nivel": 3,
+          "pregunta": "¿Qué prohíbe expresamente el Artículo 22 en cuanto a la separación familiar?",
+          "opciones": [
+            { "letra": "A", "texto": "La convivencia con abuelos" },
+            { "letra": "B", "texto": "Separar a los niños por razones económicas" },
+            { "letra": "C", "texto": "El cambio de residencia" },
+            { "letra": "D", "texto": "La convivencia con hermanos mayores" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 4,
+          "pregunta": "El Artículo 23 garantiza que los padres deben asumir la custodia y cuidado personal de sus hijos de forma:",
+          "opciones": [
+            { "letra": "A", "texto": "Opcional y temporal" },
+            { "letra": "B", "texto": "Permanente y solidaria" },
+            { "letra": "C", "texto": "Solo hasta los 10 años" },
+            { "letra": "D", "texto": "Delegada en instituciones" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 5,
+          "pregunta": "Según el Artículo 24, ¿qué comprende el derecho a los alimentos?",
+          "opciones": [
+            { "letra": "A", "texto": "Solo comida y vestido" },
+            { "letra": "B", "texto": "Alimentación, vivienda, educación, salud, recreación y otros medios para el desarrollo integral" },
+            { "letra": "C", "texto": "Solo atención médica" },
+            { "letra": "D", "texto": "Exclusivamente apoyo económico" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 6,
+          "pregunta": "De acuerdo con el Artículo 25, ¿qué elementos conforman la identidad de los niños, niñas y adolescentes?",
+          "opciones": [
+            { "letra": "A", "texto": "Nombre, nacionalidad y filiación" },
+            { "letra": "B", "texto": "Solo el nombre" },
+            { "letra": "C", "texto": "Nombre y edad" },
+            { "letra": "D", "texto": "Nombre y residencia" }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "nivel": 7,
+          "pregunta": "¿Qué derecho se protege en el Artículo 26?",
+          "opciones": [
+            { "letra": "A", "texto": "Derecho a la nacionalidad" },
+            { "letra": "B", "texto": "Derecho al debido proceso" },
+            { "letra": "C", "texto": "Derecho a la educación" },
+            { "letra": "D", "texto": "Derecho a la salud" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 8,
+          "pregunta": "Según el Artículo 27, ¿qué tipo de salud garantiza el Estado a los niños, niñas y adolescentes?",
+          "opciones": [
+            { "letra": "A", "texto": "Solo atención de urgencias" },
+            { "letra": "B", "texto": "Salud integral: bienestar físico, psicológico y social" },
+            { "letra": "C", "texto": "Salud física únicamente" },
+            { "letra": "D", "texto": "Salud preventiva para adolescentes" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 9,
+          "pregunta": "¿Qué establece el Artículo 28 sobre la educación?",
+          "opciones": [
+            { "letra": "A", "texto": "Es opcional y privado" },
+            { "letra": "B", "texto": "Es gratuito y obligatorio por parte del Estado en preescolar y nueve años de educación básica" },
+            { "letra": "C", "texto": "Solo aplica hasta primaria" },
+            { "letra": "D", "texto": "Debe ser pagado por la familia" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 10,
+          "pregunta": "Según el Artículo 30, los niños, niñas y adolescentes tienen derecho a:",
+          "opciones": [
+            { "letra": "A", "texto": "Trabajar y ahorrar desde pequeños" },
+            { "letra": "B", "texto": "Descanso, juego, recreación y participación en la vida cultural y las artes" },
+            { "letra": "C", "texto": "Estudiar sin actividades recreativas" },
+            { "letra": "D", "texto": "Participar solo en eventos deportivos" }
+          ],
+          "respuestaCorrecta": "B"
+        }
+      ]
+    },
+    {
+      "id": "edicion-art-31-39",
+      "titulo": "Edición código de la Infancia y la Adolescencia (Artículos 31 al 39)",
+      "presentacion": "¡Bienvenidos al último nivel del juego educativo “¿Quién quiere ser millonario?”! Hoy exploramos los artículos 31 al 39 del Código de la Infancia y la Adolescencia, que tratan sobre la participación, la libertad, la información, el trabajo, la discapacidad y las obligaciones de la familia.",
+      "preguntas": [
+        {
+          "nivel": 1,
+          "pregunta": "Según el Artículo 31, ¿en qué espacios tienen derecho a participar los niños, las niñas y los adolescentes?",
+          "opciones": [
+            { "letra": "A", "texto": "Solo en su casa" },
+            { "letra": "B", "texto": "Solo en la escuela" },
+            { "letra": "C", "texto": "En la familia, instituciones educativas y programas estatales o comunitarios de su interés" },
+            { "letra": "D", "texto": "Solo en actividades religiosas" }
+          ],
+          "respuestaCorrecta": "C"
+        },
+        {
+          "nivel": 2,
+          "pregunta": "El Artículo 32 reconoce el derecho de los niños, niñas y adolescentes a:",
+          "opciones": [
+            { "letra": "A", "texto": "La libre asociación y reunión con fines sociales, culturales o deportivos" },
+            { "letra": "B", "texto": "Asociarse únicamente con adultos" },
+            { "letra": "C", "texto": "Participar solo si los padres lo permiten" },
+            { "letra": "D", "texto": "No participar en grupos ni asociaciones" }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "nivel": 3,
+          "pregunta": "¿Qué establece el Artículo 33 sobre la intimidad de los niños, niñas y adolescentes?",
+          "opciones": [
+            { "letra": "A", "texto": "No tienen derecho a la privacidad" },
+            { "letra": "B", "texto": "Pueden ser grabados o expuestos sin permiso" },
+            { "letra": "C", "texto": "Tienen derecho a la intimidad personal y familiar, ya la protección contra injerencias ilegales" },
+            { "letra": "D", "texto": "Solo los adolescentes mayores de 16 años tienen intimidad" }
+          ],
+          "respuestaCorrecta": "C"
+        },
+        {
+          "nivel": 4,
+          "pregunta": "El derecho a buscar, recibir y difundir información está contemplado en:",
+          "opciones": [
+            { "letra": "A", "texto": "El Artículo 32" },
+            { "letra": "B", "texto": "El Artículo 34" },
+            { "letra": "C", "texto": "El Artículo 35" },
+            { "letra": "D", "texto": "El Artículo 37" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 5,
+          "pregunta": "¿Cuál es la edad mínima de admisión al trabajo según el Artículo 35?",
+          "opciones": [
+            { "letra": "A", "texto": "14 años" },
+            { "letra": "B", "texto": "15 años" },
+            { "letra": "C", "texto": "16 años" },
+            { "letra": "D", "texto": "18 años" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 6,
+          "pregunta": "Los adolescentes entre 15 y 17 años pueden trabajar solo si:",
+          "opciones": [
+            { "letra": "A", "texto": "Tienen autorización del inspector de trabajo o ente territorial local" },
+            { "letra": "B", "texto": "Trabajan sin permiso de los padres" },
+            { "letra": "C", "texto": "Son mayores de edad" },
+            { "letra": "D", "texto": "Tienen permiso de sus amigos" }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "nivel": 7,
+          "pregunta": "Según el Artículo 35, los niños menores de 15 años pueden trabajar solo:",
+          "opciones": [
+            { "letra": "A", "texto": "En actividades agrícolas" },
+            { "letra": "B", "texto": "En actividades artísticas, culturales, recreativas o deportivas con autorización especial" },
+            { "letra": "C", "texto": "En trabajos domésticos sin límite" },
+            { "letra": "D", "texto": "En cualquier trabajo con permiso familiar" }
+          ],
+          "respuestaCorrecta": "B"
+        },
+        {
+          "nivel": 8,
+          "pregunta": "El Artículo 36 establece que los niños, niñas y adolescentes con discapacidad tienen derecho a:",
+          "opciones": [
+            { "letra": "A", "texto": "Educación gratuita y atención especializada en salud" },
+            { "letra": "B", "texto": "Solo atención médica básica" },
+            { "letra": "C", "texto": "Ser aislados por su condición" },
+            { "letra": "D", "texto": "No participar en la vida social" }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "nivel": 9,
+          "pregunta": "Según el Artículo 37, los niños, niñas y adolescentes gozan de libertades como:",
+          "opciones": [
+            { "letra": "A", "texto": "La libertad de locomoción, pensamiento, creencias y desarrollo personal" },
+            { "letra": "B", "texto": "Solo libertad religiosa" },
+            { "letra": "C", "texto": "Libertad de trabajo desde cualquier edad" },
+            { "letra": "D", "texto": "Libertad para decidir su ciudadanía" }
+          ],
+          "respuestaCorrecta": "A"
+        },
+        {
+          "nivel": 10,
+          "pregunta": "El Artículo 39 establece que la familia debe:",
+          "opciones": [
+            { "letra": "A", "texto": "Fomentar la igualdad, el afecto, la solidaridad y el respeto entre sus miembros" },
+            { "letra": "B", "texto": "Permitir el trabajo infantil" },
+            { "letra": "C", "texto": "Desentenderse de la educación de los hijos" },
+            { "letra": "D", "texto": "Excluir a los niños con discapacidad" }
+          ],
+          "respuestaCorrecta": "A"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "millonario-quiz",
+  "version": "1.0.0",
+  "description": "Aplicación de Quiz Millonario para uso educativo offline.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "keywords": [
+    "quiz",
+    "millonario",
+    "educativo"
+  ],
+  "author": "Jeda-ca",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.jeda-ca.millonarioquiz",
+    "productName": "Millonario Quiz Educativo",
+    "files": [
+      "**/*",
+      "!node_modules/",
+      "node_modules/electron/package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "portable",
+      "icon": "assets/images/logo.ico"
+    },
+    "portable": {
+      "artifactName": "MillonarioQuiz_Portable.exe"
+    }
+  }
+}

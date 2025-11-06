@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quién Quiere Ser Millonario?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app-container">
+        
+        <div class="bg-animation-container">
+            <div class="bg-orb"></div>
+            <div class="bg-orb"></div>
+            <div class="bg-orb"></div>
+            <div class="bg-orb"></div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- PANTALLA 1: INICIO -->
+        <!-- ========================================== -->
+        <div id="pantalla-inicio" class="pantalla activa">
+            <img src="assets/images/Logo.png" alt="Logo de Quién Quiere Ser Millonario" class="logo" 
+                onerror="this.style.display='none'">
+            <h1>Bienvenido</h1>
+            <p>Selecciona una edición para comenzar.</p>
+            <main id="seleccion-edicion" class="seleccion-container">
+                <!-- JS insertará aquí los .btn-edicion -->
+            </main>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- PANTALLA 2: JUEGO -->
+        <!-- ========================================== -->
+        <div id="pantalla-juego" class="pantalla">
+            
+            <header class="juego-header">
+                <button id="btn-salir-juego" class="btn-salir">← Salir</button>
+                
+                <div class="quiz-progress-container">
+                    <span id="quiz-progress-texto">Pregunta 1 / 10</span>
+                    <div class="quiz-progress-bar-container">
+                        <div id="quiz-progress-bar" class="quiz-progress-bar"></div>
+                    </div>
+                </div>
+
+                <div class="puntaje-actual-display">
+                    <span class="puntaje-label">Puntaje</span>
+                    <span id="puntaje-actual-texto">$0</span>
+                </div>
+            </header>
+
+            <div class="juego-layout">
+                <aside class="columna-lateral" id="comodines-container">
+                    <button id="comodin-5050" class="comodin">50:50</button>
+                    <button id="comodin-llamada" class="comodin">📞</button>
+                    <button id="comodin-publico" class="comodin">📊</button>
+                </aside>
+
+                <main class="columna-central" id="pregunta-container">
+                    <div id="caja-pregunta" class="caja-pregunta">
+                        <p id="pregunta-texto">Aquí va la pregunta...</p>
+                    </div>
+                    
+                    <div id="opciones-container" class="opciones-container">
+                        <button class="opcion" data-opcion="A">
+                            <span class="opcion-letra">A:</span> 
+                            <span id="opcion-texto-A">Respuesta A</span>
+                        </button>
+                        <button class="opcion" data-opcion="B">
+                            <span class="opcion-letra">B:</span> 
+                            <span id="opcion-texto-B">Respuesta B</span>
+                        </button>
+                        <button class="opcion" data-opcion="C">
+                            <span class="opcion-letra">C:</span> 
+                            <span id="opcion-texto-C">Respuesta C</span>
+                        </button>
+                        <button class="opcion" data-opcion="D">
+                            <span class="opcion-letra">D:</span> 
+                            <span id="opcion-texto-D">Respuesta D</span>
+                        </button>
+                    </div>
+
+                    <button id="btn-siguiente-pregunta" class="btn-siguiente" style="display: none;">
+                        Siguiente Pregunta →
+                    </button>
+                </main>
+
+                <aside class="columna-lateral" id="puntaje-container">
+                    <ul id="piramide-puntaje" class="piramide-puntaje"></ul>
+                </aside>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- PANTALLA 3: RESULTADO FINAL -->
+        <!-- ========================================== -->
+        <div id="pantalla-resultado" class="pantalla">
+            <div id="resultado-icono-container" class="resultado-icono-container">
+                <!-- JS añadirá la clase .win o .loss aquí -->
+            </div>
+            <h2 id="resultado-titulo">¡Juego Terminado!</h2>
+            <p class="resultado-subtitulo">Tu puntaje final fue:</p>
+            <p id="resultado-puntaje-final" class="resultado-puntaje-final">$0</p>
+            <button id="btn-volver-inicio" class="btn-edicion">Volver al Inicio</button>
+        </div>
+
+        <!-- Botón Creador (fuera de las pantallas) -->
+        <a href="creador.html" class="btn-creador">
+            <span>+</span>
+        </a>
+
+    </div> <!-- Fin de #app-container -->
+
+    <!-- ========================================== -->
+    <!-- MODALES -->
+    <!-- ========================================== -->
+    
+    <!-- Modal Info Edición -->
+    <div id="modal-confirmar-inicio" class="modal-overlay">
+        <div class="modal-contenido modal-info">
+            <h3 id="modal-confirmar-titulo"></h3>
+            <p id="modal-confirmar-presentacion" class="modal-descripcion"></p>
+            <div class="modal-info-detalles">
+                <span id="modal-confirmar-preguntas" class="detalle-badge"></span>
+                <span class="detalle-badge">3 Comodines</span>
+            </div>
+            <ul class="modal-lista-comodines">
+                <li><strong>50:50:</strong> Elimina dos opciones incorrectas.</li>
+                <li><strong>Llamada:</strong> 60 segundos para consultar.</li>
+                <li><strong>Público:</strong> 40 segundos para consultar.</li>
+            </ul>
+            <div class="modal-botones">
+                <button id="btn-modal-cancelar-inicio" class="btn-modal btn-cancelar">Cancelar</button>
+                <button id="btn-modal-confirmar-inicio" class="btn-modal btn-confirmar">¡Jugar!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Salir -->
+    <div id="modal-confirmar-salir" class="modal-overlay">
+        <div class="modal-contenido">
+            <h3>¿Estás seguro?</h3>
+            <p>Si sales ahora, perderás todo tu progreso actual.</p>
+            <div class="modal-botones">
+                <button id="btn-modal-cancelar-salir" class="btn-modal btn-cancelar">Cancelar</button>
+                <button id="btn-modal-confirmar-salir" class="btn-modal btn-confirmar">Salir</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para Timer de Comodín -->
+    <div id="modal-comodin-timer" class="modal-overlay">
+        <div class="modal-contenido modal-timer">
+            <h3 id="modal-timer-titulo">Comodín Activado</h3>
+            <span id="timer-comodin-texto">00:00</span>
+            <div class="timer-progress-bar-container">
+            <div id="timer-comodin-progress-bar" class="timer-progress-bar"></div>
+            </div>
+            <button id="btn-modal-cerrar-timer" class="btn-modal btn-confirmar">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
