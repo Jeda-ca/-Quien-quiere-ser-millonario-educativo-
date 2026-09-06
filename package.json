@@ -1,5 +1,6 @@
 {
   "name": "millonario-quiz",
+  "productName": "Millonario Quiz Educativo",
   "version": "1.0.0",
   "description": "Aplicación de Quiz Millonario para uso educativo offline.",
   "main": "main.js",
